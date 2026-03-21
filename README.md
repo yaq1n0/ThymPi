@@ -1,4 +1,15 @@
-# Setup Guide: 
+# ThymPi - Final Year Dissertation Research Project
+<b>"An Intelligent Approach to Navigating Environments With Compliant Obstacles"</b>
+
+A research project to develop a proof-of-concept system for using sensor data to augment visual navigation systems used by autonomous robots. 
+
+A visual navigation system can classify objects but it has no context on the properties of an object, this project proves that you can use sensor data to drive intelligent decision-making such that a truly optimal path can be used. 
+
+The final hardware platform was a Raspberry Pi 3 connected to a Pi Camera running OpenCV and MPU6050 IMU, controlling a Thymio using asebamedulla. 
+
+It was able to idenfify the obstacles in its surroundings and test object compliance using IMU readings, using it to determine the truly optimal paths, accounting for obstacle compliance. 
+
+## Setup Guide: 
 
 This setup guide isn't step by step but instead a rough guide to help you get started 
 as a lot of the installation process is highly dependent on the platform you intend to run this on. 
